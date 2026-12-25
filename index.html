@@ -11,28 +11,29 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-tailwind.config={theme:{extend:{colors:{ink:'#14304A',deep:'#0A1C2C',maple:'#C4352B','maple-dark':'#A42820',paper:'#F5F3EE',line:'#DAD6CC',gold:'#E9B44C'},fontFamily:{head:['"Bricolage Grotesque"','system-ui','sans-serif'],serif:['"Instrument Serif"','Georgia','serif'],sans:['Figtree','system-ui','sans-serif']}}}};
+tailwind.config={theme:{extend:{colors:{ink:'#021B6F',deep:'#010F3D',brand:'#630786','brand-dark':'#4A0565',paper:'#F6F2F9',line:'#E3D8EA',lilac:'#C4A9D2',azure:'#0A55A8',mauve:'#8D54A0'},fontFamily:{head:['"Bricolage Grotesque"','system-ui','sans-serif'],serif:['"Instrument Serif"','Georgia','serif'],sans:['Figtree','system-ui','sans-serif']}}}};
 </script>
 <style>
 html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
-body{font-family:Figtree,system-ui,sans-serif;color:#14304A;background:#F5F3EE;-webkit-font-smoothing:antialiased}
+body{font-family:Figtree,system-ui,sans-serif;color:#021B6F;background:#F6F2F9;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.head{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
 .accent{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
-:focus-visible{outline:3px solid #E9B44C;outline-offset:3px}
+:focus-visible{outline:3px solid #8D54A0;outline-offset:3px}
 .js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js [data-reveal].in{opacity:1;transform:none}
 .zoom{transition:transform 1s cubic-bezier(.2,.7,.2,1)}.zoomwrap:hover .zoom{transform:scale(1.05)}
-.outline-num{-webkit-text-stroke:1.5px #14304A;color:transparent}
+.outline-num{-webkit-text-stroke:1.5px #021B6F;color:transparent}
 .svc .arrow{transition:transform .3s,background .3s,color .3s}
-.svc:hover .arrow,.svc.on .arrow{background:#C4352B;color:#fff;border-color:#C4352B;transform:rotate(-45deg)}
-.svc.on h3{color:#C4352B}
+.svc:hover .arrow,.svc.on .arrow{background:#630786;color:#fff;border-color:#630786;transform:rotate(-45deg)}
+.svc.on h3{color:#630786}
 details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
 details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
-.chip[aria-pressed=true]{background:#14304A;color:#fff;border-color:#14304A}
+.chip[aria-pressed=true]{background:#021B6F;color:#fff;border-color:#021B6F}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js [data-reveal]{opacity:1;transform:none;transition:none}*{transition-duration:.01ms!important}}
 </style>
 </head>
 <body class="overflow-x-hidden">
+<div class="h-1.5 bg-gradient-to-r from-brand via-mauve to-azure" aria-hidden="true"></div>
 
 <!-- Header -->
 <header class="sticky top-0 z-40 bg-paper/95 border-b border-line">
@@ -40,13 +41,13 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
     <a href="#top" class="flex items-center gap-3 group">
       <span class="w-11 h-11 shrink-0 rounded-full overflow-hidden bg-ink grid place-items-center">
         <img src="./public/logo.jpeg" alt="Legacy of Kindness logo" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-        <svg style="display:none" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 26.500s-9-5.800-9-12.200A5 5 0 0 1 16 11a5 5 0 0 1 9 3.300c0 6.400-9 12.200-9 12.200z" fill="#C4352B"/></svg>
+        <svg style="display:none" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 26.500s-9-5.800-9-12.200A5 5 0 0 1 16 11a5 5 0 0 1 9 3.300c0 6.400-9 12.200-9 12.200z" fill="#C4A9D2"/></svg>
       </span>
-      <span class="leading-tight"><span class="head block text-[1.05rem] sm:text-lg font-bold group-hover:text-maple transition-colors">Legacy of Kindness</span><span class="hidden sm:block text-[11px] font-semibold uppercase tracking-[.14em] text-ink/55">Community Association</span></span>
+      <span class="leading-tight"><span class="head block text-[1.05rem] sm:text-lg font-bold group-hover:text-brand transition-colors">Legacy of Kindness</span><span class="hidden sm:block text-[11px] font-semibold uppercase tracking-[.14em] text-ink/55">Community Association</span></span>
     </a>
     <nav class="hidden lg:flex items-center gap-9 text-[15px] font-semibold" aria-label="Main">
-      <a href="#services" class="hover:text-maple">What we do</a><a href="#about" class="hover:text-maple">About</a><a href="#help" class="hover:text-maple">Get help</a><a href="#faq" class="hover:text-maple">FAQ</a><a href="#contact" class="hover:text-maple">Contact</a>
-      <a href="#donate" class="bg-maple text-white px-6 py-3 rounded-md font-bold hover:bg-maple-dark transition-colors">Donate</a>
+      <a href="#services" class="hover:text-brand">What we do</a><a href="#about" class="hover:text-brand">About</a><a href="#help" class="hover:text-brand">Get help</a><a href="#faq" class="hover:text-brand">FAQ</a><a href="#contact" class="hover:text-brand">Contact</a>
+      <a href="#donate" class="bg-brand text-white px-6 py-3 rounded-md font-bold hover:bg-brand-dark transition-colors">Donate</a>
     </nav>
     <button id="menuBtn" type="button" class="lg:hidden p-2 -mr-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
       <svg id="icoOpen" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8h20M3 18h20"/></svg>
@@ -55,7 +56,7 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
   </div>
   <nav id="mobileNav" class="hidden lg:hidden border-t border-line bg-paper px-5 py-4 flex flex-col font-head text-2xl font-semibold" aria-label="Mobile">
     <a href="#services" class="py-3 border-b border-line">What we do</a><a href="#about" class="py-3 border-b border-line">About</a><a href="#help" class="py-3 border-b border-line">Get help</a><a href="#faq" class="py-3 border-b border-line">FAQ</a><a href="#contact" class="py-3 border-b border-line">Contact</a>
-    <a href="#donate" class="mt-5 bg-maple text-white text-center text-lg py-4 rounded-md font-bold">Donate</a>
+    <a href="#donate" class="mt-5 bg-brand text-white text-center text-lg py-4 rounded-md font-bold">Donate</a>
   </nav>
 </header>
 
@@ -66,19 +67,19 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
   <div class="absolute inset-0 bg-gradient-to-r from-deep/90 via-deep/60 to-deep/10"></div>
   <div class="absolute inset-0 bg-gradient-to-t from-deep/85 via-transparent to-transparent"></div>
   <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-28 pb-56 sm:pt-36 sm:pb-52 lg:pt-44">
-    <p class="text-sm font-bold uppercase tracking-[.18em] text-gold">North Bay, Ontario · Serving Canada</p>
-    <h1 class="mt-5 text-[2.7rem] sm:text-6xl lg:text-[5.4rem] font-bold leading-[.98] max-w-4xl">Kindness that <span class="accent text-gold text-[1.12em]">reaches</span> every neighbour.</h1>
+    <p class="text-sm font-bold uppercase tracking-[.18em] text-lilac">North Bay, Ontario · Serving Canada</p>
+    <h1 class="mt-5 text-[2.7rem] sm:text-6xl lg:text-[5.4rem] font-bold leading-[.98] max-w-4xl">Kindness that <span class="accent text-lilac text-[1.12em]">reaches</span> every neighbour.</h1>
     <p class="mt-7 text-lg sm:text-xl text-white/85 leading-relaxed max-w-xl">Poverty relief, senior and disability support, education and health programs for vulnerable individuals and families.</p>
     <div class="mt-9 flex flex-wrap gap-3">
-      <a href="#donate" class="bg-maple px-8 py-4 rounded-md font-bold hover:bg-maple-dark transition-colors">Donate today</a>
+      <a href="#donate" class="bg-brand px-8 py-4 rounded-md font-bold hover:bg-brand-dark transition-colors">Donate today</a>
       <a href="#contact" class="border-2 border-white/80 px-8 py-4 rounded-md font-bold hover:bg-white hover:text-ink transition-colors">Get support</a>
     </div>
   </div>
   <div class="absolute bottom-0 inset-x-0 border-t border-white/25 bg-deep/75">
     <div class="max-w-7xl mx-auto grid sm:grid-cols-3 sm:divide-x divide-white/20 divide-y sm:divide-y-0">
-      <a href="tel:+16476719060" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-gold">Need support?</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">647-671-9060</span></a>
-      <a href="#involved" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-gold">Want to help?</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">Volunteer with us →</span></a>
-      <a href="#donate" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-gold">Give today</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">Make a donation →</span></a>
+      <a href="tel:+16476719060" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-lilac">Need support?</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">647-671-9060</span></a>
+      <a href="#involved" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-lilac">Want to help?</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">Volunteer with us →</span></a>
+      <a href="#donate" class="px-5 lg:px-8 py-4 sm:py-6 hover:bg-white/10 transition-colors"><span class="block text-xs font-bold uppercase tracking-[.16em] text-lilac">Give today</span><span class="head block text-xl sm:text-2xl font-semibold mt-0.5">Make a donation →</span></a>
     </div>
   </div>
 </section>
@@ -93,7 +94,7 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
     <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=300&q=70" alt="" class="inline-block h-[.85em] w-[1.7em] rounded-full object-cover align-[-.1em] mx-1">
     people with disabilities <span class="text-ink/35">and learners of every age, offering</span>
     <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=300&q=70" alt="" class="inline-block h-[.85em] w-[1.7em] rounded-full object-cover align-[-.1em] mx-1">
-    <span class="accent text-maple text-[1.1em]">dignity</span> and a hand to hold.
+    <span class="accent text-brand text-[1.1em]">dignity</span> and a hand to hold.
   </p>
 </section>
 
@@ -102,7 +103,7 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
   <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28 grid lg:grid-cols-12 gap-12 lg:gap-16">
     <div class="lg:col-span-5">
       <div class="lg:sticky lg:top-28">
-        <p class="text-sm font-bold uppercase tracking-[.18em] text-maple">What we do</p>
+        <p class="text-sm font-bold uppercase tracking-[.18em] text-brand">What we do</p>
         <h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Support for every stage of life.</h2>
         <div class="hidden lg:block mt-9 aspect-[4/3] overflow-hidden rounded-md bg-ink/10">
           <img id="svcImg" src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1000&q=80" alt="" class="w-full h-full object-cover transition-opacity duration-300">
@@ -126,15 +127,15 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
     <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1400&q=80" alt="Volunteers joining hands in community solidarity" loading="lazy" class="absolute inset-0 w-full h-full object-cover">
   </div>
   <div class="bg-ink text-white px-5 sm:px-12 lg:px-16 py-16 lg:py-24 flex flex-col justify-center">
-    <p class="text-sm font-bold uppercase tracking-[.18em] text-gold">Who we are</p>
-    <h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Kindness is how we measure <span class="accent text-gold text-[1.1em]">success.</span></h2>
+    <p class="text-sm font-bold uppercase tracking-[.18em] text-lilac">Who we are</p>
+    <h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Kindness is how we measure <span class="accent text-lilac text-[1.1em]">success.</span></h2>
     <p class="mt-6 text-lg text-white/80 leading-relaxed max-w-lg">Legacy of Kindness Community Association exists to improve the quality of life of vulnerable individuals and families across Canada. We work alongside the people we serve and build programs that last beyond a single act of help.</p>
     <dl class="mt-10 max-w-lg divide-y divide-white/20 border-y border-white/20">
       <div class="py-5 flex gap-6"><dt class="head font-bold text-xl w-36 shrink-0">Dignity first</dt><dd class="text-white/75 leading-relaxed">Everyone who asks for help is treated with respect.</dd></div>
       <div class="py-5 flex gap-6"><dt class="head font-bold text-xl w-36 shrink-0">Rooted in community</dt><dd class="text-white/75 leading-relaxed">We partner with neighbours, volunteers and local organizations.</dd></div>
       <div class="py-5 flex gap-6"><dt class="head font-bold text-xl w-36 shrink-0">Open to all</dt><dd class="text-white/75 leading-relaxed">Our support reaches individuals and families across Canada.</dd></div>
     </dl>
-    <a href="#contact" class="mt-10 self-start bg-white text-ink font-bold px-8 py-4 rounded-md hover:bg-gold transition-colors">Talk to our team</a>
+    <a href="#contact" class="mt-10 self-start bg-white text-ink font-bold px-8 py-4 rounded-md hover:bg-lilac transition-colors">Talk to our team</a>
   </div>
 </section>
 <!-- IMPACT NUMBERS: once LOKCA has real figures (families supported, volunteers, years serving),
@@ -142,11 +143,11 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
 
 <!-- HOW IT WORKS -->
 <section id="help" class="max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28">
-  <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.18em] text-maple">Getting help</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Three steps. No judgement.</h2></div>
+  <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.18em] text-brand">Getting help</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Three steps. No judgement.</h2></div>
   <div class="mt-14 grid md:grid-cols-3 gap-10 md:gap-8">
     <div data-reveal class="border-t-2 border-ink pt-6"><span class="outline-num head text-7xl font-extrabold">01</span><h3 class="mt-4 text-2xl font-bold">Reach out</h3><p class="mt-2 text-ink/75 leading-relaxed">Call, email or send us a message. Tell us a little about your situation.</p></div>
-    <div data-reveal class="border-t-2 border-ink pt-6"><span class="outline-num head text-7xl font-extrabold">02</span><h3 class="mt-4 text-2xl font-bold">We listen</h3><p class="mt-2 text-ink/75 leading-relaxed">Our team talks with you to understand what support would help most.</p></div>
-    <div data-reveal class="border-t-2 border-maple pt-6"><span class="outline-num head text-7xl font-extrabold" style="-webkit-text-stroke-color:#C4352B">03</span><h3 class="mt-4 text-2xl font-bold">We connect you</h3><p class="mt-2 text-ink/75 leading-relaxed">We match you with the right program or partner and stay in touch.</p></div>
+    <div data-reveal class="border-t-2 border-azure pt-6"><span class="outline-num head text-7xl font-extrabold" style="-webkit-text-stroke-color:#0A55A8">02</span><h3 class="mt-4 text-2xl font-bold">We listen</h3><p class="mt-2 text-ink/75 leading-relaxed">Our team talks with you to understand what support would help most.</p></div>
+    <div data-reveal class="border-t-2 border-brand pt-6"><span class="outline-num head text-7xl font-extrabold" style="-webkit-text-stroke-color:#630786">03</span><h3 class="mt-4 text-2xl font-bold">We connect you</h3><p class="mt-2 text-ink/75 leading-relaxed">We match you with the right program or partner and stay in touch.</p></div>
   </div>
 </section>
 
@@ -156,8 +157,8 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
   <div class="absolute inset-0 bg-deep/85"></div>
   <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
     <div class="lg:col-span-6">
-      <p class="text-sm font-bold uppercase tracking-[.18em] text-gold">Give today</p>
-      <h2 class="mt-3 text-4xl sm:text-6xl font-bold leading-[1]">Your gift becomes someone’s <span class="accent text-gold text-[1.1em]">hope.</span></h2>
+      <p class="text-sm font-bold uppercase tracking-[.18em] text-lilac">Give today</p>
+      <h2 class="mt-3 text-4xl sm:text-6xl font-bold leading-[1]">Your gift becomes someone’s <span class="accent text-lilac text-[1.1em]">hope.</span></h2>
       <p class="mt-6 text-lg text-white/80 leading-relaxed max-w-lg">Every donation helps us reach more vulnerable families, seniors and people living with disabilities. Choose an amount and we will follow up with secure ways to give.</p>
     </div>
     <div class="lg:col-span-6">
@@ -176,7 +177,7 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
         </div>
         <label for="custom" class="block mt-5 text-sm font-semibold">Or enter another amount (CAD)</label>
         <div class="relative mt-2"><span class="absolute left-4 top-1/2 -translate-y-1/2 font-bold text-ink/45">$</span><input id="custom" type="text" inputmode="numeric" placeholder="Other amount" class="w-full border-2 border-line rounded-md pl-8 pr-4 py-3.5 bg-paper focus:bg-white focus:border-ink outline-none font-semibold"></div>
-        <a id="donateBtn" href="mailto:info@lokca.org" class="mt-6 block text-center bg-maple text-white font-bold py-4 rounded-md hover:bg-maple-dark transition-colors">Donate $50 CAD</a>
+        <a id="donateBtn" href="mailto:info@lokca.org" class="mt-6 block text-center bg-brand text-white font-bold py-4 rounded-md hover:bg-brand-dark transition-colors">Donate $50 CAD</a>
         <p class="mt-4 text-xs text-ink/60 text-center">We will email you with payment options to complete your gift.</p>
       </div>
     </div>
@@ -185,32 +186,32 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
 
 <!-- GET INVOLVED: photo tiles -->
 <section id="involved" class="max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28">
-  <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.18em] text-maple">Get involved</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">More ways to make a difference.</h2></div>
+  <div class="max-w-2xl"><p class="text-sm font-bold uppercase tracking-[.18em] text-brand">Get involved</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">More ways to make a difference.</h2></div>
   <div class="mt-12 grid md:grid-cols-2 gap-5">
     <a href="mailto:info@lokca.org?subject=Volunteer%20enquiry" class="zoomwrap group relative block aspect-[4/3] sm:aspect-[5/4] overflow-hidden rounded-md bg-ink">
       <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=1100&q=80" alt="Volunteers sharing a warm moment" loading="lazy" class="zoom absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-t from-deep/90 via-deep/20 to-transparent"></div>
-      <div class="absolute bottom-0 p-7 sm:p-9 text-white"><h3 class="text-3xl sm:text-4xl font-bold">Volunteer</h3><p class="mt-2 text-white/85 max-w-sm leading-relaxed">Share your time and skills. We will match you with a program that fits your schedule.</p><span class="mt-4 inline-block font-bold border-b-2 border-gold pb-0.5">Offer your time →</span></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-brand/90 via-deep/30 to-transparent"></div>
+      <div class="absolute bottom-0 p-7 sm:p-9 text-white"><h3 class="text-3xl sm:text-4xl font-bold">Volunteer</h3><p class="mt-2 text-white/85 max-w-sm leading-relaxed">Share your time and skills. We will match you with a program that fits your schedule.</p><span class="mt-4 inline-block font-bold border-b-2 border-lilac pb-0.5">Offer your time →</span></div>
     </a>
     <a href="mailto:info@lokca.org?subject=Partnership%20enquiry" class="zoomwrap group relative block aspect-[4/3] sm:aspect-[5/4] overflow-hidden rounded-md bg-ink">
       <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1100&q=80" alt="Community partners collaborating" loading="lazy" class="zoom absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-t from-deep/90 via-deep/20 to-transparent"></div>
-      <div class="absolute bottom-0 p-7 sm:p-9 text-white"><h3 class="text-3xl sm:text-4xl font-bold">Partner with us</h3><p class="mt-2 text-white/85 max-w-sm leading-relaxed">Businesses, schools and community groups can team up with us on programs and drives.</p><span class="mt-4 inline-block font-bold border-b-2 border-gold pb-0.5">Start a conversation →</span></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-azure/90 via-deep/30 to-transparent"></div>
+      <div class="absolute bottom-0 p-7 sm:p-9 text-white"><h3 class="text-3xl sm:text-4xl font-bold">Partner with us</h3><p class="mt-2 text-white/85 max-w-sm leading-relaxed">Businesses, schools and community groups can team up with us on programs and drives.</p><span class="mt-4 inline-block font-bold border-b-2 border-lilac pb-0.5">Start a conversation →</span></div>
     </a>
   </div>
 </section>
 
 <!-- BIG CALL BAND -->
-<section class="bg-maple text-white">
+<section class="bg-brand text-white">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 md:py-20 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
-    <div><p class="text-sm font-bold uppercase tracking-[.18em] text-white/80">Need support right now?</p><a href="tel:+16476719060" class="head block mt-2 text-5xl sm:text-7xl lg:text-8xl font-extrabold leading-none hover:text-gold transition-colors">647-671-9060</a></div>
-    <p class="max-w-sm text-lg text-white/90 leading-relaxed">Prefer to write? Email <a href="mailto:info@lokca.org" class="font-bold underline underline-offset-4 hover:text-gold">info@lokca.org</a> and our team will reply as soon as we can.</p>
+    <div><p class="text-sm font-bold uppercase tracking-[.18em] text-white/80">Need support right now?</p><a href="tel:+16476719060" class="head block mt-2 text-5xl sm:text-7xl lg:text-8xl font-extrabold leading-none hover:text-lilac transition-colors">647-671-9060</a></div>
+    <p class="max-w-sm text-lg text-white/90 leading-relaxed">Prefer to write? Email <a href="mailto:info@lokca.org" class="font-bold underline underline-offset-4 hover:text-lilac">info@lokca.org</a> and our team will reply as soon as we can.</p>
   </div>
 </section>
 
 <!-- FAQ -->
 <section id="faq" class="max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28 grid lg:grid-cols-12 gap-12">
-  <div class="lg:col-span-4"><p class="text-sm font-bold uppercase tracking-[.18em] text-maple">Answers</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Common questions</h2></div>
+  <div class="lg:col-span-4"><p class="text-sm font-bold uppercase tracking-[.18em] text-brand">Answers</p><h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">Common questions</h2></div>
   <div class="lg:col-span-8 border-t border-ink">
     <details class="border-b border-line py-6"><summary class="flex justify-between items-center gap-6 head text-xl sm:text-2xl font-semibold">Who can ask for support?<span class="pl text-3xl font-light leading-none">+</span></summary><p class="mt-3 text-ink/75 leading-relaxed max-w-2xl">We serve vulnerable individuals and families across Canada. Contact us to talk about your situation and we will point you to the right help.</p></details>
     <details class="border-b border-line py-6"><summary class="flex justify-between items-center gap-6 head text-xl sm:text-2xl font-semibold">How can I donate?<span class="pl text-3xl font-light leading-none">+</span></summary><p class="mt-3 text-ink/75 leading-relaxed max-w-2xl">Choose an amount in the donate section or email info@lokca.org. We will send you the available ways to give.</p></details>
@@ -223,12 +224,12 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
 <section id="contact" class="bg-white border-t border-line">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 md:py-28 grid lg:grid-cols-12 gap-14">
     <div class="lg:col-span-5">
-      <p class="text-sm font-bold uppercase tracking-[.18em] text-maple">Contact us</p>
+      <p class="text-sm font-bold uppercase tracking-[.18em] text-brand">Contact us</p>
       <h2 class="mt-3 text-4xl sm:text-5xl font-bold leading-[1.02]">We’d love to hear from you.</h2>
       <dl class="mt-10 space-y-7">
-        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Phone</dt><dd class="mt-1"><a class="head text-2xl font-semibold hover:text-maple" href="tel:+16476719060">647-671-9060</a></dd></div>
-        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Email</dt><dd class="mt-1"><a class="head text-2xl font-semibold hover:text-maple" href="mailto:info@lokca.org">info@lokca.org</a></dd></div>
-        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Visit</dt><dd class="mt-1 text-lg leading-relaxed">205-66 Josephine Street<br>North Bay, Ontario P1B 0A7, Canada<br><a class="inline-block mt-2 font-bold text-maple border-b-2 border-maple" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=66+Josephine+Street+North+Bay+Ontario+P1B+0A7">View on map →</a></dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Phone</dt><dd class="mt-1"><a class="head text-2xl font-semibold hover:text-brand" href="tel:+16476719060">647-671-9060</a></dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Email</dt><dd class="mt-1"><a class="head text-2xl font-semibold hover:text-brand" href="mailto:info@lokca.org">info@lokca.org</a></dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-[.16em] text-ink/50">Visit</dt><dd class="mt-1 text-lg leading-relaxed">205-66 Josephine Street<br>North Bay, Ontario P1B 0A7, Canada<br><a class="inline-block mt-2 font-bold text-brand border-b-2 border-brand" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=66+Josephine+Street+North+Bay+Ontario+P1B+0A7">View on map →</a></dd></div>
       </dl>
     </div>
     <form id="contactForm" class="lg:col-span-7 bg-paper rounded-md p-7 sm:p-10 space-y-6" novalidate>
@@ -237,8 +238,8 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
         <div><label for="email" class="block text-sm font-bold mb-2">Your email</label><input id="email" type="email" class="w-full border-2 border-line rounded-md px-4 py-3.5 bg-white focus:border-ink outline-none"></div>
       </div>
       <div><label for="message" class="block text-sm font-bold mb-2">How can we help?</label><textarea id="message" rows="5" placeholder="Tell us a little about how we can support you, or how you’d like to get involved." class="w-full border-2 border-line rounded-md px-4 py-3.5 bg-white focus:border-ink outline-none resize-y"></textarea></div>
-      <p id="formMsg" class="hidden text-sm text-maple font-semibold" role="alert">Please enter your name, a valid email and a message.</p>
-      <button type="submit" class="bg-maple text-white font-bold px-9 py-4 rounded-md hover:bg-maple-dark transition-colors">Send message →</button>
+      <p id="formMsg" class="hidden text-sm text-brand font-semibold" role="alert">Please enter your name, a valid email and a message.</p>
+      <button type="submit" class="bg-brand text-white font-bold px-9 py-4 rounded-md hover:bg-brand-dark transition-colors">Send message →</button>
     </form>
   </div>
 </section>
@@ -248,8 +249,8 @@ details .pl{transition:transform .25s}details[open] .pl{transform:rotate(45deg)}
 <footer class="bg-deep text-white/75 overflow-hidden">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-16 grid sm:grid-cols-2 lg:grid-cols-12 gap-10 text-sm">
     <div class="lg:col-span-6"><p class="head text-2xl text-white font-bold">Legacy of Kindness Community Association</p><p class="mt-3 max-w-md leading-relaxed">Improving the quality of life of vulnerable individuals and families across Canada.</p></div>
-    <div class="lg:col-span-3"><p class="text-xs font-bold uppercase tracking-[.16em] text-gold">Explore</p><ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="#services">What we do</a></li><li><a class="hover:text-white" href="#about">About us</a></li><li><a class="hover:text-white" href="#help">Get help</a></li><li><a class="hover:text-white" href="#donate">Donate</a></li><li><a class="hover:text-white" href="#faq">FAQ</a></li></ul></div>
-    <div class="lg:col-span-3"><p class="text-xs font-bold uppercase tracking-[.16em] text-gold">Contact</p><ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="tel:+16476719060">647-671-9060</a></li><li><a class="hover:text-white" href="mailto:info@lokca.org">info@lokca.org</a></li><li class="leading-relaxed">205-66 Josephine Street<br>North Bay, ON P1B 0A7</li></ul></div>
+    <div class="lg:col-span-3"><p class="text-xs font-bold uppercase tracking-[.16em] text-lilac">Explore</p><ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="#services">What we do</a></li><li><a class="hover:text-white" href="#about">About us</a></li><li><a class="hover:text-white" href="#help">Get help</a></li><li><a class="hover:text-white" href="#donate">Donate</a></li><li><a class="hover:text-white" href="#faq">FAQ</a></li></ul></div>
+    <div class="lg:col-span-3"><p class="text-xs font-bold uppercase tracking-[.16em] text-lilac">Contact</p><ul class="mt-4 space-y-2.5"><li><a class="hover:text-white" href="tel:+16476719060">647-671-9060</a></li><li><a class="hover:text-white" href="mailto:info@lokca.org">info@lokca.org</a></li><li class="leading-relaxed">205-66 Josephine Street<br>North Bay, ON P1B 0A7</li></ul></div>
   </div>
   <p class="head select-none whitespace-nowrap text-center font-extrabold text-white/[.06] text-[17vw] leading-[.9] mt-10" aria-hidden="true">KINDNESS</p>
   <div class="border-t border-white/10"><p class="max-w-7xl mx-auto px-5 lg:px-8 py-5 text-xs text-white/55">© <span id="year"></span> Legacy of Kindness Community Association. All rights reserved.</p></div>
